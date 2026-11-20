@@ -1,4 +1,3 @@
-
 import { Container } from "react-bootstrap";
 import ZoomableCarousel from "../components/ZoomableCarousel";
 import "../css/portfolio.css";
@@ -37,15 +36,18 @@ import gem2 from "../assets/portfolio/gem2.png";
 import gem3 from "../assets/portfolio/gem3.png";
 import gem4 from "../assets/portfolio/gem4.png";
 import gem5 from "../assets/portfolio/gem5.png";
-
+import { useId, useState } from "react";
 // COMPONENTE PROGETTO
 
 function ProjectCarousel({ project }) {
+  const [expanded, setExpanded] = useState(false);
+  const descriptionId = useId();
+
+  const [intro, ...details] = project.description;
+
   return (
     <article className="portfolio-project">
-      <h2 className="portfolio-project__title">
-        {project.title}
-      </h2>
+      <h2 className="portfolio-project__title">{project.title}</h2>
 
       <ZoomableCarousel
         items={project.slides}
@@ -54,14 +56,37 @@ function ProjectCarousel({ project }) {
       />
 
       <div className="portfolio-project__content">
-        {project.description.map((paragraph, index) => (
-          <p
-            key={index}
-            className="portfolio-project__description"
-          >
-            {paragraph}
-          </p>
-        ))}
+        <p className="portfolio-project__description">{intro}</p>
+
+        {details.length > 0 && (
+          <>
+            <div
+              id={descriptionId}
+              className={`portfolio-project__expandable ${
+                expanded ? "is-expanded" : ""
+              }`}
+              inert={!expanded}
+            >
+              <div className="portfolio-project__expandable-inner">
+                {details.map((paragraph, index) => (
+                  <p key={index} className="portfolio-project__description">
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+            </div>
+
+            <button
+              type="button"
+              className="portfolio-project__toggle"
+              aria-expanded={expanded}
+              aria-controls={descriptionId}
+              onClick={() => setExpanded(!expanded)}
+            >
+              {expanded ? "Mostra meno −" : "Leggi di più +"}
+            </button>
+          </>
+        )}
       </div>
     </article>
   );
@@ -217,40 +242,29 @@ function Portfolio() {
 
   return (
     <main className="portfolio-page">
-
       <section className="portfolio-hero page-hero">
         <Container>
-          <p className="portfolio-hero__eyebrow">
-            PORTFOLIO
-          </p>
+          <p className="portfolio-hero__eyebrow">PORTFOLIO</p>
 
-          <h1>
-            Progetti, idee e direzioni visive.
-          </h1>
+          <h1>Progetti, idee e direzioni visive.</h1>
 
           <p className="portfolio-hero__text">
-            Una raccolta di applicazioni web, piattaforme
-            digitali e concept progettati per integrare
-            funzionalità, esperienza utente e identità visiva.
+            Una raccolta di applicazioni web, piattaforme digitali e concept
+            progettati per integrare funzionalità, esperienza utente e identità
+            visiva.
           </p>
         </Container>
       </section>
 
       <section className="portfolio-section">
         <Container>
-          <p className="portfolio-section__label">
-            PROGETTI
-          </p>
+          <p className="portfolio-section__label">PROGETTI</p>
 
           {projects.map((project) => (
-            <ProjectCarousel
-              key={project.title}
-              project={project}
-            />
+            <ProjectCarousel key={project.title} project={project} />
           ))}
         </Container>
       </section>
-
     </main>
   );
 }
