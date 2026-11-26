@@ -1,7 +1,8 @@
 import { Container } from "react-bootstrap";
+import { Link } from "react-router-dom";
 import ZoomableCarousel from "./ZoomableCarousel";
 import "../css/homefooter.css";
-import { Link } from "react-router-dom";
+
 import img1 from "../assets/portfolio/img1.png";
 import img2 from "../assets/portfolio/img2.png";
 import img3 from "../assets/portfolio/img3.png";
@@ -37,24 +38,6 @@ import gem2 from "../assets/portfolio/gem2.png";
 import gem3 from "../assets/portfolio/gem3.png";
 import gem4 from "../assets/portfolio/gem4.png";
 import gem5 from "../assets/portfolio/gem5.png";
-
-import pic1 from "../assets/portfolio/mobile/pic1.png";
-import pic2 from "../assets/portfolio/mobile/pic2.png";
-import pic3 from "../assets/portfolio/mobile/pic3.png";
-import pic4 from "../assets/portfolio/mobile/pic4.png";
-import pic5 from "../assets/portfolio/mobile/pic5.png";
-import pic6 from "../assets/portfolio/mobile/pic6.png";
-import pic7 from "../assets/portfolio/mobile/pic7.png";
-import pic8 from "../assets/portfolio/mobile/pic8.png";
-import pic9 from "../assets/portfolio/mobile/pic9.png";
-import pic10 from "../assets/portfolio/mobile/pic10.png";
-import pic11 from "../assets/portfolio/mobile/pic11.png";
-import pic12 from "../assets/portfolio/mobile/pic12.png";
-import pic13 from "../assets/portfolio/mobile/pic13.png";
-import pic14 from "../assets/portfolio/mobile/pic14.png";
-import pic15 from "../assets/portfolio/mobile/pic15.png";
-import pic16 from "../assets/portfolio/mobile/pic16.png";
-import pic17 from "../assets/portfolio/mobile/pic17.png";
 
 const desktopImages = [
   img1,
@@ -95,34 +78,9 @@ const desktopImages = [
   img17,
 ];
 
-const mobileImages = [
-  pic1,
-  pic2,
-  pic3,
-  pic4,
-  pic5,
-  pic6,
-  pic7,
-  pic8,
-  pic9,
-  pic10,
-  pic11,
-  pic12,
-  pic13,
-  pic14,
-  pic15,
-  pic16,
-  pic17,
-];
-
 const portfolioItems = desktopImages.map((src, index) => ({
   src,
   alt: `Progetto web - schermata ${index + 1}`,
-}));
-
-const mobileItems = mobileImages.map((src, index) => ({
-  src,
-  alt: `Layout mobile - schermata ${index + 1}`,
 }));
 
 function HomeFooter() {
@@ -142,7 +100,10 @@ function HomeFooter() {
 
       <section className="home-portfolio-link">
         <Container>
-          <Link to="/portfolio" className="home-portfolio-link__anchor">
+          <Link
+            to="/portfolio"
+            className="home-portfolio-link__anchor"
+          >
             <div className="home-portfolio-link__content">
               <span className="home-portfolio-link__eyebrow">
                 ESPLORA I PROGETTI
@@ -153,7 +114,10 @@ function HomeFooter() {
               <p>Soluzioni digitali, senza il superfluo.</p>
             </div>
 
-            <span className="home-portfolio-link__arrow" aria-hidden="true">
+            <span
+              className="home-portfolio-link__arrow"
+              aria-hidden="true"
+            >
               ↗
             </span>
 
