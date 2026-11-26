@@ -144,7 +144,7 @@ function Form1() {
         </section>
 
         <section className="quote-form__section">
-          <h3>Il sito che ti serve</h3>
+          <h3>il progetto che hai in mente </h3>
 
           <div className="quote-form__grid">
             <Form.Group className="quote-form__field" controlId="sector">
