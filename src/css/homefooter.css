@@ -265,7 +265,7 @@
 .home-portfolio-link__arrow {
   background: var(--bg);
   color: var(--prugna);
-  transform: translate(5px, -5px);
+  transform: translate(6px, -5px);
 }
 
 .home-portfolio-link__anchor:focus-visible {
