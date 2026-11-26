@@ -83,6 +83,7 @@ function Form1() {
           <h2>Compila il brief.</h2>
         </div>
 
+        {/* Protezione antispam */}
         <div className="quote-form__honeypot" aria-hidden="true">
           <label htmlFor="website">Sito web</label>
           <input
@@ -94,11 +95,15 @@ function Form1() {
           />
         </div>
 
+        {/* DATI DI CONTATTO */}
         <section className="quote-form__section">
           <h3>Dati di contatto</h3>
 
           <div className="quote-form__grid">
-            <Form.Group className="quote-form__field" controlId="name">
+            <Form.Group
+              className="quote-form__field"
+              controlId="name"
+            >
               <Form.Label>Nome e cognome *</Form.Label>
               <Form.Control
                 type="text"
@@ -109,7 +114,10 @@ function Form1() {
               />
             </Form.Group>
 
-            <Form.Group className="quote-form__field" controlId="email">
+            <Form.Group
+              className="quote-form__field"
+              controlId="email"
+            >
               <Form.Label>Email *</Form.Label>
               <Form.Control
                 type="email"
@@ -120,7 +128,10 @@ function Form1() {
               />
             </Form.Group>
 
-            <Form.Group className="quote-form__field" controlId="phone">
+            <Form.Group
+              className="quote-form__field"
+              controlId="phone"
+            >
               <Form.Label>Telefono</Form.Label>
               <Form.Control
                 type="tel"
@@ -130,7 +141,10 @@ function Form1() {
               />
             </Form.Group>
 
-            <Form.Group className="quote-form__field" controlId="company">
+            <Form.Group
+              className="quote-form__field"
+              controlId="company"
+            >
               <Form.Label>Nome attività *</Form.Label>
               <Form.Control
                 type="text"
@@ -143,107 +157,266 @@ function Form1() {
           </div>
         </section>
 
+        {/* INFORMAZIONI SUL PROGETTO */}
         <section className="quote-form__section">
-          <h3>il progetto che hai in mente </h3>
+          <h3>Il progetto che hai in mente</h3>
 
           <div className="quote-form__grid">
-            <Form.Group className="quote-form__field" controlId="sector">
-              <Form.Label>Settore *</Form.Label>
+            <Form.Group
+              className="quote-form__field"
+              controlId="sector"
+            >
+              <Form.Label>Settore di attività *</Form.Label>
 
               <Form.Select name="sector" defaultValue="" required>
                 <option value="" disabled>
                   Seleziona un settore
                 </option>
+
                 <option value="professionista">
                   Professionista o consulente
                 </option>
-                <option value="attivita-locale">Attività locale</option>
-                <option value="artigiano">Artigiano</option>
-                <option value="piccola-impresa">Piccola impresa</option>
-                <option value="creativo">Creativo o portfolio</option>
-                <option value="altro">Altro</option>
+
+                <option value="attivita-locale">
+                  Attività locale
+                </option>
+
+                <option value="artigiano">
+                  Artigiano
+                </option>
+
+                <option value="piccola-impresa">
+                  Piccola impresa
+                </option>
+
+                <option value="creativo">
+                  Creativo o portfolio
+                </option>
+
+                <option value="startup">
+                  Startup
+                </option>
+
+                <option value="azienda">
+                  Azienda
+                </option>
+
+                <option value="privato">
+                  Privato
+                </option>
+
+                <option value="altro">
+                  Altro
+                </option>
               </Form.Select>
             </Form.Group>
 
-            <Form.Group className="quote-form__field" controlId="siteType">
-              <Form.Label>Tipo di sito *</Form.Label>
+            {/* Mantiene siteType per compatibilità con il backend */}
+            <Form.Group
+              className="quote-form__field"
+              controlId="siteType"
+            >
+              <Form.Label>Che servizio richiedi? *</Form.Label>
 
               <Form.Select name="siteType" defaultValue="" required>
                 <option value="" disabled>
-                  Seleziona una tipologia
+                  Seleziona un servizio
                 </option>
-                <option value="sito-vetrina">Sito vetrina</option>
-                <option value="landing-page">Landing page</option>
-                <option value="portfolio-personale">Portfolio personale</option>
+
+                <option value="sito-vetrina">
+                  Sito web / Sito vetrina
+                </option>
+
+                <option value="landing-page">
+                  Landing page
+                </option>
+
+                <option value="ecommerce">
+                  E-commerce
+                </option>
+
+                <option value="applicativo-web">
+                  Applicativo web / Web app
+                </option>
+
+                <option value="software-personalizzato">
+                  Software personalizzato
+                </option>
+
+                <option value="gestionale">
+                  Gestionale aziendale
+                </option>
+
+                <option value="automazione">
+                  Automazione dei processi
+                </option>
+
+                <option value="portfolio-personale">
+                  Portfolio personale
+                </option>
+
                 <option value="attivita-locale">
                   Sito per attività locale
                 </option>
-                <option value="restyling">Restyling sito esistente</option>
-                <option value="consulenza">Consulenza o ottimizzazione</option>
+
+                <option value="restyling">
+                  Restyling o aggiornamento
+                </option>
+
+                <option value="consulenza">
+                  Consulenza o ottimizzazione
+                </option>
+
+                <option value="altro">
+                  Altro servizio
+                </option>
               </Form.Select>
             </Form.Group>
 
-            <Form.Group className="quote-form__field" controlId="goal">
-              <Form.Label>Obiettivo principale *</Form.Label>
+            <Form.Group
+              className="quote-form__field"
+              controlId="goal"
+            >
+              <Form.Label>Obiettivo del progetto *</Form.Label>
 
               <Form.Select name="goal" defaultValue="" required>
                 <option value="" disabled>
                   Seleziona un obiettivo
                 </option>
-                <option value="contatti">Ottenere più contatti</option>
-                <option value="presentazione">
-                  Presentare servizi o attività
+
+                <option value="contatti">
+                  Acquisire nuovi clienti
                 </option>
-                <option value="portfolio">Mostrare lavori e progetti</option>
-                <option value="vendita">Vendere online</option>
+
+                <option value="presentazione">
+                  Migliorare la presenza digitale
+                </option>
+
+                <option value="portfolio">
+                  Mostrare lavori e progetti
+                </option>
+
+                <option value="vendita">
+                  Vendere online
+                </option>
+
+                <option value="digitalizzazione">
+                  Digitalizzare la mia attività
+                </option>
+
+                <option value="automazione">
+                  Automatizzare i processi
+                </option>
+
+                <option value="gestione">
+                  Migliorare la gestione aziendale
+                </option>
+
+                <option value="prodotto-digitale">
+                  Sviluppare un prodotto digitale
+                </option>
+
                 <option value="aggiornamento">
-                  Aggiornare un sito esistente
+                  Migliorare una soluzione esistente
+                </option>
+
+                <option value="altro">
+                  Altro obiettivo
                 </option>
               </Form.Select>
             </Form.Group>
 
-            <Form.Group className="quote-form__field" controlId="existingSite">
-              <Form.Label>Hai già un sito?</Form.Label>
+            {/* Mantiene existingSite per compatibilità con il backend */}
+            <Form.Group
+              className="quote-form__field"
+              controlId="existingSite"
+            >
+              <Form.Label>
+                A che punto è il tuo progetto?
+              </Form.Label>
 
               <Form.Select name="existingSite" defaultValue="">
-                <option value="">Seleziona una risposta</option>
-                <option value="no">No, parto da zero</option>
-                <option value="rifare">Sì, ma va rifatto</option>
-                <option value="ottimizzare">Sì, ma va ottimizzato</option>
+                <option value="">
+                  Seleziona una risposta
+                </option>
+
+                <option value="no">
+                  Parto da zero
+                </option>
+
+                <option value="rifare">
+                  Ho già una soluzione da rifare
+                </option>
+
+                <option value="ottimizzare">
+                  Ho già una soluzione da migliorare
+                </option>
               </Form.Select>
             </Form.Group>
           </div>
         </section>
 
+        {/* BUDGET E TEMPISTICHE */}
         <section className="quote-form__section">
           <h3>Budget e tempistiche</h3>
 
           <div className="quote-form__grid">
-            <Form.Group className="quote-form__field" controlId="budget">
+            <Form.Group
+              className="quote-form__field"
+              controlId="budget"
+            >
               <Form.Label>Budget indicativo *</Form.Label>
 
               <Form.Select name="budget" defaultValue="" required>
                 <option value="" disabled>
                   Seleziona una fascia
                 </option>
-                <option value="meno-1000">Meno di 1.000 €</option>
-                <option value="1000-2000">1.000 € – 2.000 €</option>
-                <option value="2000-3500">2.000 € – 3.500 €</option>
-                <option value="oltre-3500">Oltre 3.500 €</option>
-                <option value="da-definire">Da definire</option>
+
+                <option value="meno-1000">
+                  Meno di 1.000 €
+                </option>
+
+                <option value="1000-2000">
+                  1.000 € – 2.000 €
+                </option>
+
+                <option value="2000-3500">
+                  2.000 € – 3.500 €
+                </option>
+
+                <option value="oltre-3500">
+                  Oltre 3.500 €
+                </option>
+
+                <option value="da-definire">
+                  Da definire
+                </option>
               </Form.Select>
             </Form.Group>
 
-            <Form.Group className="quote-form__field" controlId="timeline">
+            <Form.Group
+              className="quote-form__field"
+              controlId="timeline"
+            >
               <Form.Label>Tempistiche *</Form.Label>
 
               <Form.Select name="timeline" defaultValue="" required>
                 <option value="" disabled>
                   Seleziona una tempistica
                 </option>
-                <option value="subito">Il prima possibile</option>
-                <option value="un-mese">Entro un mese</option>
-                <option value="due-mesi">Entro due mesi</option>
+
+                <option value="subito">
+                  Il prima possibile
+                </option>
+
+                <option value="un-mese">
+                  Entro un mese
+                </option>
+
+                <option value="due-mesi">
+                  Entro due mesi
+                </option>
+
                 <option value="senza-scadenza">
                   Non ho una scadenza precisa
                 </option>
@@ -252,21 +425,28 @@ function Form1() {
           </div>
         </section>
 
+        {/* DESCRIZIONE DEL PROGETTO */}
         <section className="quote-form__section">
-          <Form.Group className="quote-form__field" controlId="message">
-            <Form.Label>Raccontaci qualcosa in più sul progetto *</Form.Label>
+          <Form.Group
+            className="quote-form__field"
+            controlId="message"
+          >
+            <Form.Label>
+              Raccontaci qualcosa in più sul progetto *
+            </Form.Label>
 
             <Form.Control
               as="textarea"
               name="message"
               rows={7}
-              placeholder="Servizi, pubblico di riferimento, pagine necessarie, idee o dettagli utili."
+              placeholder="Descrivi la tua idea, le funzionalità desiderate, le esigenze della tua attività e gli obiettivi che vuoi raggiungere."
               maxLength={4000}
               required
             />
           </Form.Group>
         </section>
 
+        {/* CONSENSO */}
         <Form.Check
           className="quote-form__check"
           type="checkbox"
@@ -276,6 +456,7 @@ function Form1() {
           required
         />
 
+        {/* INVIO RICHIESTA */}
         <div className="quote-form__actions">
           <button
             className="quote-form__submit"
@@ -293,6 +474,7 @@ function Form1() {
         )}
       </Form>
 
+      {/* MODALE DI CONFERMA */}
       <Modal
         show={showModal}
         onHide={() => setShowModal(false)}
