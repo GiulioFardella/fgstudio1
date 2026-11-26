@@ -140,17 +140,7 @@ function HomeFooter() {
         </Container>
       </section>
 
-      <section className="home-mobile-showcase">
-        <Container>
-          <h2>Mobile layout</h2>
-
-          <ZoomableCarousel
-            items={mobileItems}
-            className="home-mobile-showcase__carousel"
-            imageClassName="home-mobile-showcase__image"
-          />
-        </Container>
-      </section>
+     
     </>
   );
 }
