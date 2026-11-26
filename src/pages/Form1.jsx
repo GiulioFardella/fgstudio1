@@ -68,7 +68,7 @@ function Form1() {
     } catch (submitError) {
       setError(
         submitError.message ||
-          "Si è verificato un errore. Riprova più tardi."
+          "Si è verificato un errore. Riprova più tardi. :) "
       );
     } finally {
       setIsSending(false);
