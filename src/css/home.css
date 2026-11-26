@@ -3,7 +3,7 @@ body {
 }
 
 #hero-section {
-  min-height: 60vh;
+  min-height: 10vh;
   overflow: hidden;
   background: linear-gradient(
     to bottom,
@@ -14,7 +14,7 @@ body {
 }
 
 #hero-section > .container {
-  min-height: 60vh;
+  min-height: 10vh;
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(18rem, 0.9fr);
   align-items: start;

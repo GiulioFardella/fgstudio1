@@ -1,7 +1,7 @@
 import { Container } from "react-bootstrap";
 import ZoomableCarousel from "./ZoomableCarousel";
 import "../css/homefooter.css";
-
+import { Link } from "react-router-dom";
 import img1 from "../assets/portfolio/img1.png";
 import img2 from "../assets/portfolio/img2.png";
 import img3 from "../assets/portfolio/img3.png";
@@ -140,7 +140,29 @@ function HomeFooter() {
         </Container>
       </section>
 
-     
+      <section className="home-portfolio-link">
+        <Container>
+          <Link to="/portfolio" className="home-portfolio-link__anchor">
+            <div className="home-portfolio-link__content">
+              <span className="home-portfolio-link__eyebrow">
+                ESPLORA I PROGETTI
+              </span>
+
+              <h2>Siti web, applicativi e software.</h2>
+
+              <p>Soluzioni digitali, senza il superfluo.</p>
+            </div>
+
+            <span className="home-portfolio-link__arrow" aria-hidden="true">
+              ↗
+            </span>
+
+            <div className="home-portfolio-link__bottom">
+              Scopri il portfolio
+            </div>
+          </Link>
+        </Container>
+      </section>
     </>
   );
 }
