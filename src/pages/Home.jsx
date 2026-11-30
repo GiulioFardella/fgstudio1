@@ -15,11 +15,7 @@ function Home() {
           </h2>
         </Container>
       </section>
-      <div className="home-dots" aria-hidden="true">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
+     
       <MiddleHome />
 
       <HomeFooter />

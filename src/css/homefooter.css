@@ -227,12 +227,12 @@
   font-weight: 400;
   letter-spacing: -0.025em;
 }
-
 /* FRECCIA SVG */
 
 .home-portfolio-link__arrow {
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: clamp(4rem, 9vw, 9rem);
   aspect-ratio: 1;
   border-radius: 50%;
@@ -245,8 +245,9 @@
 
 .home-portfolio-link__arrow svg {
   display: block;
-  width: 45%;
-  height: 45%;
+  width: clamp(2rem, 4vw, 4rem);
+  height: clamp(2rem, 4vw, 4rem);
+  flex-shrink: 0;
 }
 
 /* RIGA INFERIORE */
@@ -305,8 +306,8 @@
   }
 
   .home-portfolio-link__arrow svg {
-    width: 50%;
-    height: 50%;
+    width: 1.8rem;
+    height: 1.8rem;
   }
 
   .home-portfolio-link__content p {

@@ -105,31 +105,3 @@ body {
     }
   }
 }
-.home-dots {
-  display: flex;
-  align-items: flex-end;
-  gap: 10px;
-  padding: 0 0 2rem;
-  padding-left: max(calc((100% - 1140px) / 2), 8%);
-}
-
-.home-dots span {
-  display: block;
-  background: var(--azzurro);
-  border-radius: 0;
-}
-
-.home-dots span:nth-child(1) {
-  width: 9px;
-  height: 9px;
-}
-
-.home-dots span:nth-child(2) {
-  width: 15px;
-  height: 15px;
-}
-
-.home-dots span:nth-child(3) {
-  width: 24px;
-  height: 24px;
-}

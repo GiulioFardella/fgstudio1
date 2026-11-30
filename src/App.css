@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Roboto:wght@100..900&display=swap");
 :root {
   --bg: #ffffff;
   --text: #181717cf;
@@ -8,6 +9,7 @@
   --azzurro: #a6e4fc;
   --radius-sm: 8px;
   --transition-base: 180ms ease;
+  --bs-body-font-family: "Montserrat", Arial, sans-serif;
 }
 @keyframes page-hero-enter {
   from {
@@ -29,4 +31,10 @@
   .page-hero > .container {
     animation: none;
   }
+}
+body {
+  margin: 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
