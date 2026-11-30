@@ -248,7 +248,7 @@
   color: var(--prugna);
   flex-shrink: 0;
   transition: transform 300ms ease;
-  margin-right: 20rem;
+  margin-right: 10rem;
 }
 
 .portfolio-arrow::before {
