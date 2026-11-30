@@ -8,7 +8,7 @@ function Home() {
     <>
       <section id="hero-section">
         <Container>
-          <h1>Dritti al punto.</h1>
+          <h1>Come l'aria.</h1>
 
           <h2>
             Trasformiamo idee in spazi digitali veloci e fatti per farsi capire.

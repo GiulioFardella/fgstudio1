@@ -100,10 +100,7 @@ function HomeFooter() {
 
       <section className="home-portfolio-link">
         <Container>
-          <Link
-            to="/portfolio"
-            className="home-portfolio-link__anchor"
-          >
+          <Link to="/portfolio" className="home-portfolio-link__anchor">
             <div className="home-portfolio-link__content">
               <span className="home-portfolio-link__eyebrow">
                 ESPLORA I PROGETTI
@@ -114,12 +111,7 @@ function HomeFooter() {
               <p>Soluzioni digitali, senza il superfluo.</p>
             </div>
 
-            <span
-              className="home-portfolio-link__arrow"
-              aria-hidden="true"
-            >
-              ↗
-            </span>
+            <span className="portfolio-arrow" aria-hidden="true" />
 
             <div className="home-portfolio-link__bottom">
               Scopri il portfolio
